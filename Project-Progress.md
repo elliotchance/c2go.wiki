@@ -19,3 +19,10 @@ There are functions provided in newer versions of C, see [this complete list](ht
 ## stdio.h
 
 Only `printf()` and `scanf()` are supported right now.
+
+# C Language
+
+The following general languages features are not supported:
+
+* Function pointers.
+* `union`s.
