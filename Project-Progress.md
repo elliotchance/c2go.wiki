@@ -10,6 +10,10 @@ This header file is fully supported.
 
 It's important to note that `assert.h` only provides the `assert` macro. Since it is a macro and is expanded to include the the original details of the assertion failure, so you will see the file path and line numbers of the C file, not the Go file.
 
+## ctypes.h
+
+All of the functions for `ctype.h` are supported.
+
 ## math.h
 
 All of the C99 functions are supported, you can find a [list of them here](https://github.com/elliotchance/c2go/tree/master/tests/math).
