@@ -6,10 +6,10 @@ This method is not set in stone, it will change as needed.
 
 There is at least [4 active milestones](https://github.com/elliotchance/c2go/milestones) at any given time:
 
-1. [Future Release](https://github.com/elliotchance/c2go/milestone/11) - This milestone is a placeholder for all issues that are planned to go into a future release, but it is not yet clear what that release will be.
-2. [Will Not Release](https://github.com/elliotchance/c2go/milestone/12) - This is a placeholder milestone for items that will not be released in any future version. This includes questions, undecided or changes to big we cannot decide if they should even be released.
-3. The current version milestone. For example, "0.9.x".
-4. The next version milestone. For example, "0.10.x".
+1. The current version milestone. For example, "0.9.x".
+2. The next version milestone. For example, "0.10.x".
+3. [Future Release](https://github.com/elliotchance/c2go/milestone/11) - This milestone is a placeholder for all issues that are planned to go into a future release, but it is not yet clear what that release will be.
+4. [Will Not Release](https://github.com/elliotchance/c2go/milestone/12) - This is a placeholder milestone for items that will not be released in any future version. This includes questions, undecided or changes to big we cannot decide if they should even be released.
 
 # Incoming Issues and Pull Requests
 
