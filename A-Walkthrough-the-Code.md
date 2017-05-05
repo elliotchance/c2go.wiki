@@ -18,11 +18,34 @@ The `clang` program parses C and produces text that represents the internal clan
 
 ![clang output](http://ehsanakhgari.org/wp-content/uploads/2015/12/Screen-Shot-2015-12-03-at-5.02.38-PM.png)
 
+This text (once the colours have been removed) is parsed by [`ast.Parse()`](https://godoc.org/github.com/elliotchance/c2go/ast#Parse) to produce an object that looks similar to:
+
+```go
+*ast.FunctionDecl {
+    Name: "foo"
+    Type: "void (struct S *)"
+    Children: []*ast.Node{
+        *ast.ParmVarDecl{
+            Used: true
+            Name: "s"
+            Type: "struct S *"
+        }
+        *ast.CompoundStmt{
+            Children: []*ast.Node{
+                *ast.CallExpr{
+                    // ...
+                }
+            }
+        }
+    }
+}
+```
+
+I say similar because there are lots of other attributes extract that are not shown to keep the output short.
+
 ---
 
 Random notes:
-
-This text (once the colours have been removed) ...
 
 The first thing to understand is where the input is coming from. c2go does not parse the C code itself, instead it uses clang to parse the C and output an AST. The AST describes C code in a machine readable format.
 
