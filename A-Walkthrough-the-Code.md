@@ -68,16 +68,11 @@ The transpiling is done in the [`transpiler`](https://github.com/elliotchance/c2
 
 One ambiguous thing is that both packages are called "ast". When using the Go AST it is aliased to "goast".
 
----
+# Packages
 
-Random notes:
+Here is a short description of where you will find things:
 
-The Codebase
-Documentation can be found here.
-
-* ast - contains the code for parsing the clang AST output and building the AST that will be transpiled. Each file in the package represents a different AST node and has an associated test file.
-* darwin 
-* linux 
-* noarch 
-* transpiler
-* util 
+* `ast` contains the code for parsing the clang AST output and building the AST. Each file in the package represents a different AST node and has an associated test file with examples.
+* `transpiler` contains methods for transpiling the `ast` nodes into the [Go AST](https://golang.org/pkg/go/ast/). This is where most of the code is currently located.
+* `noarch`, `darwin` and `linux` contains Go implementations of low-level functions for each system. These functions are usually provided by cstdlib. `noarch` contains that are required on multiple system or are the same implementation on multiple systems.
+* `util` contains helper functions and other common utilities that is shared by the other packages.
