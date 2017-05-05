@@ -20,7 +20,7 @@ The `clang` program parses C and produces text that represents the internal clan
 
 This text (once the colours have been removed) is parsed by [`ast.Parse()`](https://godoc.org/github.com/elliotchance/c2go/ast#Parse) to produce an object that looks similar to:
 
-```go
+```
 *ast.FunctionDecl {
     Name: "foo"
     Type: "void (struct S *)"
@@ -43,15 +43,34 @@ This text (once the colours have been removed) is parsed by [`ast.Parse()`](http
 
 I say similar because there are lots of other attributes extract that are not shown to keep the output short.
 
+# Transpiling the AST
+
+Transpiling (an amalgamation of the words, *trans*late and comp*ile*) is the process of translating some course code to some other source code. This can be done in all sorts of different ways by we iterate through the AST structure and produce a new Go AST.
+
+The transpiling is done in the [`transpiler`](https://github.com/elliotchance/c2go/tree/master/transpiler) package. When we pass in the AST in the example above to `transpiler.TranspileAST()` it will return a new Go AST that looks similar:
+
+
+```
+*ast.FuncDecl{
+    Name: "foo"
+    Type: *ast.FuncType{
+        Params: []*goast.Field{
+            *ast.Field{
+                Names: []*ast.Ident{"s"}
+                Type:  "struct S *"
+            }
+        }
+        Body: *ast.CompoundStmt{
+            // ...
+        }
+}
+```
+
+One ambiguous thing is that both packages are called "ast". When using the Go AST it is aliased to "goast".
+
 ---
 
 Random notes:
-
-The first thing to understand is where the input is coming from. c2go does not parse the C code itself, instead it uses clang to parse the C and output an AST. The AST describes C code in a machine readable format.
-
-C2go reads this input and translates the text into its own structure.
-
-The AST is then transpiled into a Go AST.
 
 The Codebase
 Documentation can be found here.
