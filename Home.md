@@ -1,10 +1,9 @@
 Welcome to the c2go wiki!
 
-Some of the pages below are not available yet.
-
 # For Users
 
 * [[Project Progress]] - What is and isn't supported?
+* [[Frequently Asked Questions (FAQ)]]
 
 # For Developers
 
