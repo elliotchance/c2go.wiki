@@ -1,9 +1,17 @@
+**Project**
+
+* [Who maintains the c2go project?](#who-maintains-the-c2go-project)
+
 **Generated Code**
 
 * [Why are C strings (`const char*`) treated as `[]byte`, instead of using Go's `string` type?](#why-are-c-strings-const-char-treated-as-byte-instead-of-using-gos-string-type)
 * [Why are all pointers converted into slices?](#why-are-all-pointers-converted-into-slices)
 
 ---
+
+### Who maintains the c2go project?
+
+At the moment it is written and maintained primarily [by myself](https://github.com/elliotchance). All contributions (big and small) are absolutely welcome and encouraged. There is still a lot of awesome work to be done.
 
 ### Why are C strings (`const char*`) treated as `[]byte`, instead of using Go's `string` type?
 
