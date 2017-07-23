@@ -1,6 +1,7 @@
 **Project**
 
 * [Who maintains the c2go project?](#who-maintains-the-c2go-project)
+* [Does c2go support transpiling of C++?](#does-c2go-support-transpiling-of-c)
 
 **Generated Code**
 
@@ -12,6 +13,10 @@
 ### Who maintains the c2go project?
 
 At the moment it is written and maintained primarily [by myself](https://github.com/elliotchance). All contributions (big and small) are absolutely welcome and encouraged. There is still a lot of awesome work to be done.
+
+### Does c2go support transpiling of C++?
+
+At the moment, no. However the clang AST used to transpile the input does support C++ so this will happen at some point in the future. Creating a useful tool to work with C is an enormous job and we would like to focus on that first, instead of spreading the project too thin and doing a poor job at converting both C and C++.
 
 ### Why are C strings (`const char*`) treated as `[]byte`, instead of using Go's `string` type?
 
