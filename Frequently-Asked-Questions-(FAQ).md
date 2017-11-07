@@ -2,6 +2,7 @@
 
 * [Who maintains the c2go project?](#who-maintains-the-c2go-project)
 * [Does c2go support transpiling of C++?](#does-c2go-support-transpiling-of-c)
+* [How are the release names chosen?](#how-are-the-release-names-chosen)
 
 **Generated Code**
 
@@ -17,6 +18,14 @@ At the moment it is written and maintained primarily [by myself](https://github.
 ### Does c2go support transpiling of C++?
 
 At the moment, no. However the clang AST used to transpile the input does support C++ so this will happen at some point in the future. Creating a useful tool to work with C is an enormous job and we would like to focus on that first, instead of spreading the project too thin and doing a poor job at converting both C and C++.
+
+### How are the release names chosen?
+
+The release names are based on the [chemical elements](https://en.wikipedia.org/wiki/List_of_chemical_elements). Each release uses a chemical element that starts with the next available alphabetical letter. So for example the first releases were: Actinium (v0.1.0), Barium (v0.2.0), Cadmium (v0.3.0), etc.
+
+Since multiple chemical elements start with the same letter, the highest sort order is chosen when all elements are sorted alphabetically (Actinium comes before another other element starting with "A").
+
+Once all letters are exhausted the process will repeat with the same rules but excluding the chemical elements already used. So Aluminium would be the next release after Zinc.
 
 ### Why are C strings (`const char*`) treated as `[]byte`, instead of using Go's `string` type?
 
