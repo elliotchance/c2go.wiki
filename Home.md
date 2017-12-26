@@ -2,7 +2,6 @@ Welcome to the c2go wiki!
 
 # For Users
 
-* [[Project Progress]] - What is and isn't supported?
 * [[Frequently Asked Questions (FAQ)]]
 * [[Contributing]] - There are lot's of ways to contribute apart from submitting patches.
 
