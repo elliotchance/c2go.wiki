@@ -4,7 +4,7 @@ There are lots of ways to contribute to the c2go project. There is no contributi
 2. Submit a bug or request a new feature by raising an issue on [the issue tracker](https://github.com/elliotchance/c2go/issues).
 3. Help the project and others by promoting it. Writing a blog post, posting on social media (Twitter, Facebook, etc) or even telling a friend or colleague about the project can go a really long way.
 4. Ask questions or just say hello on [our Gitter](https://gitter.im/c2goproject/Lobby). This is where you will get the fastest responses and be able to have discussions with others about anything to do with the project.
-5. **Become a contributor.** There are lots of [small issues](https://github.com/elliotchance/c2go/issues?q=is%3Aopen+is%3Aissue+label%3Asmall) to get your started. Don't hesitate to ask questions on [Gitter](https://gitter.im/c2goproject/Lobby).
+5. **Become a contributor.** There are lots of [small issues](https://github.com/elliotchance/c2go/issues?utf8=✓&q=is%3Aopen+is%3Aissue+label%3A%22a%3A+small%22+) to get your started. Don't hesitate to ask questions on [Gitter](https://gitter.im/c2goproject/Lobby).
 
 ---
 
