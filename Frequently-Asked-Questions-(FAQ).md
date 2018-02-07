@@ -9,6 +9,10 @@
 * [Why are C strings (`const char*`) treated as `[]byte`, instead of using Go's `string` type?](#why-are-c-strings-const-char-treated-as-byte-instead-of-using-gos-string-type)
 * [Why are all pointers converted into slices?](#why-are-all-pointers-converted-into-slices)
 
+**Testing**
+
+* [How do I run a single integration test file?](#how-do-i-run-a-single-integration-test-file)
+
 ---
 
 ### Who maintains the c2go project?
@@ -49,3 +53,11 @@ int *b = &a;
 ```
 
 In this case we create a slice for `b` (the same as all pointers) but we manipulate the internal pointer of the slice data to point to the location of `a`. When `b` is dereferenced (`*b` or `b[0]`) the value will refer to the value of `a`. This is also true when changing the value of `a` or the dereferenced `b` as they point to the same memory location.
+
+### How do I run a single integration test file?
+
+Running all of the integration tests can take a while. You can run a single file with:
+
+```bash
+go test -tags=integration -run TestIntegrationScripts/tests/while.c
+```
